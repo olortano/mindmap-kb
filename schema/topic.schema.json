@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/olortano/mindmap-kb/main/schema/topic.schema.json",
+  "title": "topic",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "object",
+      "properties": {
+        "pl": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "pl",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "pl": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "pl",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "body": {
+      "type": "object",
+      "properties": {
+        "pl": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "pl",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "glossaryIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 64,
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "sourceRef": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "own-words",
+            "textbook-citation",
+            "public-spec"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)(?![\\s\\S]*(?<![A-Za-z])(?:(?:[Tt][Oo][Dd][Oo][Ss]?|[Tt][Bb][Dd]|[Ff][Ii][Xx][Mm][Ee]|[Ss][Ll][Ii][Dd][Ee][Ss]?|[Ss][Ll][Ii][Dd][Ee][Ss][Hh][Oo][Ww]|[Pp][Pp][Tt][Xx]?|[Pp][Oo][Ww][Ee][Rr][Pp][Oo][Ii][Nn][Tt])(?![A-Za-z])|[Ss][Ll][Aa][Jj][Dd]))"
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 2048,
+          "pattern": "^https:\\/\\/[A-Za-z0-9-]+(?:\\.[A-Za-z0-9-]+)+(?::\\d+)?(?:[/?#]\\S*)?$"
+        }
+      },
+      "required": [
+        "type",
+        "note"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "summary",
+    "body",
+    "glossaryIds",
+    "sourceRef"
+  ],
+  "additionalProperties": false
+}

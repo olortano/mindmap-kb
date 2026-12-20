@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/olortano/mindmap-kb/main/schema/exercise.schema.json",
+  "title": "exercise",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "topicId": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "object",
+      "properties": {
+        "pl": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "pl",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "prompt": {
+      "type": "object",
+      "properties": {
+        "pl": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "pl",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "parameters": {
+      "minItems": 1,
+      "maxItems": 6,
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "maxLength": 32,
+                "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+              },
+              "type": {
+                "type": "string",
+                "const": "int"
+              },
+              "min": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "max": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "step": {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              "unit": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "name",
+              "type",
+              "min",
+              "max",
+              "step",
+              "unit"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "maxLength": 32,
+                "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+              },
+              "type": {
+                "type": "string",
+                "const": "float"
+              },
+              "min": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "step": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "unit": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "name",
+              "type",
+              "min",
+              "max",
+              "step",
+              "unit"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "answer": {
+      "type": "object",
+      "properties": {
+        "formula": {
+          "type": "string",
+          "maxLength": 500,
+          "pattern": "\\S"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "tolerance": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "absolute"
+                },
+                "value": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              },
+              "required": [
+                "type",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "relative"
+                },
+                "value": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "exclusiveMaximum": 1
+                }
+              },
+              "required": [
+                "type",
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "formula",
+        "unit",
+        "tolerance"
+      ],
+      "additionalProperties": false
+    },
+    "sourceRef": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "own-words",
+            "textbook-citation",
+            "public-spec"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)(?![\\s\\S]*(?<![A-Za-z])(?:(?:[Tt][Oo][Dd][Oo][Ss]?|[Tt][Bb][Dd]|[Ff][Ii][Xx][Mm][Ee]|[Ss][Ll][Ii][Dd][Ee][Ss]?|[Ss][Ll][Ii][Dd][Ee][Ss][Hh][Oo][Ww]|[Pp][Pp][Tt][Xx]?|[Pp][Oo][Ww][Ee][Rr][Pp][Oo][Ii][Nn][Tt])(?![A-Za-z])|[Ss][Ll][Aa][Jj][Dd]))"
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 2048,
+          "pattern": "^https:\\/\\/[A-Za-z0-9-]+(?:\\.[A-Za-z0-9-]+)+(?::\\d+)?(?:[/?#]\\S*)?$"
+        }
+      },
+      "required": [
+        "type",
+        "note"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "topicId",
+    "title",
+    "prompt",
+    "parameters",
+    "answer",
+    "sourceRef"
+  ],
+  "additionalProperties": false
+}

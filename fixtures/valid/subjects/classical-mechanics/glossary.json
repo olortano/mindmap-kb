@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {
+      "id": "net-force",
+      "term": { "pl": "siła wypadkowa", "en": "net force" },
+      "definition": {
+        "pl": "Suma wektorowa wszystkich sił działających na ciało.",
+        "en": "The vector sum of all forces acting on a body."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "newton-unit",
+      "term": { "pl": "niuton", "en": "newton" },
+      "definition": {
+        "pl": "Jednostka siły w układzie SI: 1 N = 1 kg·m/s².",
+        "en": "The SI unit of force: 1 N = 1 kg·m/s²."
+      },
+      "sourceRef": {
+        "type": "public-spec",
+        "note": "SI Brochure, 9th edition, table of derived units with special names.",
+        "url": "https://www.bipm.org/en/publications/si-brochure"
+      }
+    }
+  ]
+}
