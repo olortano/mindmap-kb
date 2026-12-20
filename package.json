@@ -1,0 +1,26 @@
+{
+  "name": "mindmap-kb",
+  "private": true,
+  "description": "Public shared knowledge base for MindMap",
+  "license": "CC-BY-SA-4.0",
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "pnpm typecheck && pnpm schema:check && node scripts/check.ts",
+    "test:guardrails": "node scripts/test-guardrails.ts",
+    "schema:generate": "node scripts/generate-schema.ts",
+    "schema:check": "node scripts/generate-schema.ts --check",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "ajv": "8.20.0",
+    "typescript": "7.1.2"
+  }
+}

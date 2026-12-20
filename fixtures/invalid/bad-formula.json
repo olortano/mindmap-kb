@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bad-formula",
+  "topicId": "newton-second-law",
+  "title": { "pl": "Średnie przyspieszenie", "en": "Average acceleration" },
+  "prompt": {
+    "pl": "Ciało zmienia prędkość o {{v}} m/s między chwilą 1 s a chwilą {{t}} s. Oblicz średnie przyspieszenie.",
+    "en": "A body changes its velocity by {{v}} m/s between the instants 1 s and {{t}} s. Calculate the average acceleration."
+  },
+  "parameters": [
+    { "name": "v", "type": "int", "min": 2, "max": 20, "step": 1, "unit": "m/s" },
+    { "name": "t", "type": "int", "min": 1, "max": 9, "step": 1, "unit": "s" }
+  ],
+  "answer": {
+    "formula": "v / (t - 1)",
+    "unit": "m/s^2",
+    "tolerance": { "type": "absolute", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Synthetic fixture written from scratch for the guardrail tests."
+  }
+}

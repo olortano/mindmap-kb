@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "classical-mechanics",
+  "title": { "pl": "Mechanika klasyczna", "en": "Classical mechanics" },
+  "description": {
+    "pl": "Ruch ciał i siły, które go zmieniają.",
+    "en": "The motion of bodies and the forces that change it."
+  },
+  "mindMap": {
+    "nodes": [
+      {
+        "id": "mechanics",
+        "label": { "pl": "Mechanika", "en": "Mechanics" },
+        "parentId": null
+      },
+      {
+        "id": "dynamics",
+        "label": { "pl": "Dynamika", "en": "Dynamics" },
+        "parentId": "mechanics"
+      },
+      {
+        "id": "second-law",
+        "label": { "pl": "II zasada dynamiki", "en": "Second law of motion" },
+        "parentId": "dynamics",
+        "topicId": "newton-second-law"
+      }
+    ]
+  }
+}

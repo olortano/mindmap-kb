@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "newton-second-law",
+  "title": { "pl": "Druga zasada dynamiki", "en": "Newton's second law" },
+  "summary": {
+    "pl": "Przyspieszenie ciała jest proporcjonalne do siły wypadkowej.",
+    "en": "The acceleration of a body is proportional to the net force."
+  },
+  "body": {
+    "pl": "Siła wypadkowa F nadaje ciału o stałej masie m przyspieszenie a, przy czym F = m · a. Im większa masa, tym mniejsze przyspieszenie przy tej samej sile.",
+    "en": "A net force F gives a body of constant mass m an acceleration a, where F = m · a. The larger the mass, the smaller the acceleration for the same force."
+  },
+  "glossaryIds": ["net-force", "newton-unit"],
+  "sourceRef": {
+    "type": "textbook-citation",
+    "note": "Halliday, Resnick, Walker, Fundamentals of Physics, chapter 5: Force and Motion I."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "pii-email",
+  "title": { "pl": "Trzecia zasada dynamiki", "en": "Newton's third law" },
+  "summary": {
+    "pl": "Siły wzajemnego oddziaływania mają równe wartości.",
+    "en": "The forces of a mutual interaction are equal in magnitude."
+  },
+  "body": {
+    "pl": "Siły akcji i reakcji mają przeciwne zwroty.",
+    "en": "Action and reaction forces point in opposite directions. Questions: jan.testowy@example.com"
+  },
+  "glossaryIds": ["net-force"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Synthetic fixture written from scratch for the guardrail tests."
+  }
+}
