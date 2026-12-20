@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "supply-and-demand",
+  "title": { "pl": "Popyt i podaż", "en": "Supply and demand" },
+  "summary": {
+    "pl": "Na rynku konkurencyjnym cena zmierza do poziomu, przy którym wielkość popytu równa się wielkości podaży.",
+    "en": "In a competitive market the price moves to the level at which quantity demanded equals quantity supplied."
+  },
+  "body": {
+    "pl": "Popyt opisuje, ile dobra nabywcy chcą i mogą kupić przy każdej cenie, a podaż, ile producenci chcą przy niej sprzedać. Zakładamy rynek konkurencyjny, na którym pojedynczy uczestnik nie ma wpływu na cenę. Każdą krzywą rysuje się przy założeniu, że pozostałe czynniki, takie jak dochody, ceny innych dóbr i koszty produkcji, są stałe.\n\nCena równowagi zrównuje wielkość popytu z wielkością podaży, czyli Qd = Qs. Poniżej niej powstaje niedobór i nabywcy podbijają cenę. Powyżej niej powstaje nadwyżka i sprzedawcy cenę obniżają. Zmiana ceny samego dobra oznacza ruch wzdłuż krzywej. Zmiana dochodu, ceny substytutu lub kosztów produkcji przesuwa całą krzywą.\n\nNiech Qd = 120 − 2P i Qs = 3P − 30, gdzie P to cena skrzynki jabłek w PLN, a Q to liczba skrzynek dziennie. Z równania 120 − 2P = 3P − 30 otrzymujemy 5P = 150, więc P = 30 i Q = 120 − 60 = 60. Następnie dochody rosną i przy każdej cenie nabywcy chcą kupić o 25 skrzynek więcej, czyli Qd = 145 − 2P. Przy cenie 30 PLN wielkość popytu wynosi teraz 85, a wielkość podaży nadal 60, więc brakuje 25 skrzynek. Cena rośnie do poziomu, przy którym 145 − 2P = 3P − 30. Stąd 5P = 175, P = 35 i Q = 75.\n\nBłędem byłoby stwierdzenie, że wzrosła tu podaż. Przesunęła się tylko krzywa popytu, a wielkość podaży wzrosła z 60 do 75 skrzynek wzdłuż niezmienionej krzywej podaży. Model zawodzi, gdy cena nie może się swobodnie zmieniać. Przy ustawowej cenie maksymalnej niższej od ceny równowagi niedobór się utrzymuje.",
+    "en": "Demand describes how much of a good buyers are willing and able to buy at each price, and supply how much producers want to sell at it. We assume a competitive market where no participant can influence the price. Each curve is drawn with other factors constant, such as incomes, other goods' prices and production costs.\n\nThe equilibrium price equates quantity demanded and quantity supplied, so Qd = Qs. Below it there is a shortage and buyers bid the price up. Above it there is a surplus and sellers cut the price. A change in the good's own price is a movement along a curve. A change in income, a substitute's price or production costs shifts a whole curve.\n\nLet Qd = 120 − 2P and Qs = 3P − 30, where P is the price of a crate of apples in PLN and Q is crates per day. From 120 − 2P = 3P − 30 we get 5P = 150, so P = 30 and Q = 120 − 60 = 60. Then incomes rise and buyers want 25 more crates at every price, so Qd = 145 − 2P. At 30 PLN quantity demanded is now 85 and quantity supplied still 60, so 25 crates are missing. The price rises until 145 − 2P = 3P − 30. Hence 5P = 175, P = 35 and Q = 75.\n\nIt is a mistake to say that supply increased here. Only the demand curve shifted, and quantity supplied rose from 60 to 75 crates along an unchanged supply curve. The model fails when the price cannot move freely. Under a legal price ceiling below equilibrium, the shortage persists."
+  },
+  "glossaryIds": ["demand", "equilibrium-price", "shortage"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Explanation and numeric example written from scratch for this knowledge base; the content is standard introductory microeconomics."
+  }
+}

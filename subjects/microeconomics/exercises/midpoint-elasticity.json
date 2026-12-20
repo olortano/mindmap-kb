@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "midpoint-elasticity",
+  "topicId": "price-elasticity",
+  "title": { "pl": "Elastyczność łukowa popytu", "en": "Midpoint elasticity of demand" },
+  "prompt": {
+    "pl": "Palarnia podniosła cenę kawy z {{p1}} PLN do {{p2}} PLN za kg. Tygodniowa wielkość popytu spadła z {{q1}} kg do {{q2}} kg, a pozostałe czynniki się nie zmieniły. Oblicz elastyczność cenową popytu wzorem łukowym, w którym zmiany ceny i ilości odnosi się do średnich z wartości początkowej i końcowej. Podaj wynik ze znakiem, z dokładnością do 3 miejsc po przecinku.",
+    "en": "A coffee roaster raised the price of coffee from {{p1}} PLN to {{p2}} PLN per kg. Weekly quantity demanded fell from {{q1}} kg to {{q2}} kg, and other factors did not change. Calculate the price elasticity of demand with the midpoint formula, in which the changes in price and quantity are divided by the averages of the initial and final values. Give the result with its sign, to 3 decimal places."
+  },
+  "parameters": [
+    { "name": "p1", "type": "int", "min": 40, "max": 50, "step": 2, "unit": "PLN/kg" },
+    { "name": "p2", "type": "int", "min": 56, "max": 70, "step": 2, "unit": "PLN/kg" },
+    { "name": "q1", "type": "int", "min": 200, "max": 260, "step": 10, "unit": "kg" },
+    { "name": "q2", "type": "int", "min": 120, "max": 180, "step": 10, "unit": "kg" }
+  ],
+  "answer": {
+    "formula": "((q2 - q1) / ((q1 + q2) / 2)) / ((p2 - p1) / ((p1 + p2) / 2))",
+    "unit": "1",
+    "tolerance": { "type": "relative", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise and parameter ranges written from scratch for this knowledge base; the method is standard introductory microeconomics."
+  }
+}

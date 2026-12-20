@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "equilibrium-price",
+  "topicId": "supply-and-demand",
+  "title": { "pl": "Cena równowagi", "en": "Equilibrium price" },
+  "prompt": {
+    "pl": "Na konkurencyjnym rynku jabłek dzienny popyt opisuje równanie Qd = {{a}} − {{b}} · P, a dzienną podaż równanie Qs = {{d}} · P − {{c}}. P to cena skrzynki w PLN, a Qd i Qs to liczby skrzynek. Cena może się swobodnie zmieniać. Oblicz cenę równowagi w PLN. Podaj wynik z dokładnością do 2 miejsc po przecinku.",
+    "en": "In a competitive market for apples, daily demand is given by Qd = {{a}} − {{b}} · P and daily supply by Qs = {{d}} · P − {{c}}. P is the price of a crate in PLN, and Qd and Qs are numbers of crates. The price can move freely. Calculate the equilibrium price in PLN. Give the result to 2 decimal places."
+  },
+  "parameters": [
+    { "name": "a", "type": "int", "min": 100, "max": 200, "step": 10, "unit": "1" },
+    { "name": "b", "type": "int", "min": 2, "max": 5, "step": 1, "unit": "1/PLN" },
+    { "name": "c", "type": "int", "min": 10, "max": 30, "step": 5, "unit": "1" },
+    { "name": "d", "type": "int", "min": 2, "max": 6, "step": 1, "unit": "1/PLN" }
+  ],
+  "answer": {
+    "formula": "(a + c) / (b + d)",
+    "unit": "PLN",
+    "tolerance": { "type": "relative", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise and parameter ranges written from scratch for this knowledge base; the method is standard introductory microeconomics."
+  }
+}

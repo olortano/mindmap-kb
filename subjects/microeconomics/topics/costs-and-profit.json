@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "costs-and-profit",
+  "title": { "pl": "Koszty i zysk", "en": "Costs and profit" },
+  "summary": {
+    "pl": "Przedsiębiorstwo będące cenobiorcą maksymalizuje zysk, gdy cena równa się rosnącemu kosztowi krańcowemu, o ile cena pokrywa przeciętny koszt zmienny.",
+    "en": "A price-taking firm maximizes profit where price equals rising marginal cost, provided that the price covers average variable cost."
+  },
+  "body": {
+    "pl": "Zysk to utarg całkowity pomniejszony o koszt całkowity TC. Zysk księgowy odejmuje koszty jawne, takie jak płace i czynsz. Zysk ekonomiczny odejmuje także koszt alternatywny zasobów właściciela, na przykład pensję, z której zrezygnował.\n\nCenobiorca sprzedaje każdą jednostkę po cenie rynkowej P. Dopóki cena przewyższa koszt krańcowy MC, dodatkowa jednostka zwiększa zysk, więc przy rosnącym MC optymalna produkcja spełnia warunek P = MC. W krótkim okresie koszt stały ponosi się nawet przy zerowej produkcji. O jej wstrzymaniu decyduje więc porównanie ceny z przeciętnym kosztem zmiennym AVC, a nie z przeciętnym kosztem całkowitym ATC.\n\nNiech TC = 36 + 4q + q², gdzie q to dzienna produkcja w kg, a TC obejmuje koszty alternatywne. Wtedy MC = 4 + 2q, AVC = 4 + q i ATC = 36/q + 4 + q. Przy cenie 24 PLN za kg warunek 24 = 4 + 2q daje q = 10. Utarg wynosi 24·10 = 240 PLN, koszt 36 + 40 + 100 = 176 PLN, a zysk ekonomiczny 240 − 176 = 64 PLN. Jeśli 15 PLN z kosztu stałego to utracona pensja właściciela, zysk księgowy wynosi 64 + 15 = 79 PLN.\n\nBłędem jest wstrzymywanie produkcji przy każdej stracie. Próg rentowności leży w minimum ATC, czyli przy q = 6 i cenie 16 PLN. Przy cenie 12 PLN najlepsze jest q = 4, które daje utarg 48 PLN, koszt 36 + 16 + 16 = 68 PLN i stratę 20 PLN. Wstrzymanie produkcji oznaczałoby stratę 36 PLN. Cena przewyższa tu AVC równy 8 PLN, więc w krótkim okresie warto produkować. Opłaca się przestać dopiero przy cenie niższej od minimum AVC, tutaj poniżej 4 PLN.",
+    "en": "Profit is total revenue minus total cost TC. Accounting profit subtracts explicit costs, such as wages and rent. Economic profit also subtracts the opportunity cost of the owner's resources, such as a forgone salary.\n\nA price taker sells every unit at the market price P. While the price exceeds marginal cost MC, another unit raises profit, so with rising MC optimal output satisfies P = MC. In the short run the fixed cost is paid even at zero output. The shutdown decision therefore compares the price with average variable cost AVC, not average total cost ATC.\n\nLet TC = 36 + 4q + q², where q is daily output in kg and TC includes opportunity costs. Then MC = 4 + 2q, AVC = 4 + q and ATC = 36/q + 4 + q. At 24 PLN per kg, the condition 24 = 4 + 2q gives q = 10. Revenue is 24·10 = 240 PLN, cost 36 + 40 + 100 = 176 PLN, and economic profit 240 − 176 = 64 PLN. If 15 PLN of the fixed cost is the owner's forgone salary, accounting profit is 64 + 15 = 79 PLN.\n\nIt is a mistake to shut down at every loss. Break-even lies at minimum ATC, at q = 6 and a price of 16 PLN. At 12 PLN the best output is q = 4, with revenue 48 PLN, cost 36 + 16 + 16 = 68 PLN and loss 20 PLN. Shutting down would lose 36 PLN. The price exceeds AVC, here 8 PLN, so producing pays in the short run. Stopping pays only below minimum AVC, here below 4 PLN."
+  },
+  "glossaryIds": ["marginal-cost", "average-variable-cost", "economic-profit", "break-even-point"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Explanation and numeric example written from scratch for this knowledge base; the content is standard introductory microeconomics."
+  }
+}

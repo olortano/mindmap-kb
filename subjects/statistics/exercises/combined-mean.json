@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "combined-mean",
+  "topicId": "descriptive-statistics",
+  "title": { "pl": "Średnia dwóch połączonych grup", "en": "Mean of two combined groups" },
+  "prompt": {
+    "pl": "W dwóch rozłącznych grupach studentów zmierzono czas dojazdu na uczelnię. Liczebność grupy A wynosi {{n1}}, a średni czas dojazdu w tej grupie to {{m1}} min. Liczebność grupy B wynosi {{n2}}, a średni czas dojazdu to {{m2}} min. Oblicz średni czas dojazdu wszystkich studentów z obu grup łącznie. Podaj wynik w minutach, z dokładnością do dwóch miejsc po przecinku.",
+    "en": "Travel time to campus was measured in two separate groups of students. Group A has size {{n1}} and a mean travel time of {{m1}} min. Group B has size {{n2}} and a mean travel time of {{m2}} min. Calculate the mean travel time of all students in both groups together. Give the result in minutes, to two decimal places."
+  },
+  "parameters": [
+    { "name": "n1", "type": "int", "min": 10, "max": 30, "step": 1, "unit": "1" },
+    { "name": "m1", "type": "float", "min": 15, "max": 30, "step": 0.5, "unit": "min" },
+    { "name": "n2", "type": "int", "min": 40, "max": 80, "step": 1, "unit": "1" },
+    { "name": "m2", "type": "float", "min": 45, "max": 60, "step": 0.5, "unit": "min" }
+  ],
+  "answer": {
+    "formula": "(n1 * m1 + n2 * m2) / (n1 + n2)",
+    "unit": "min",
+    "tolerance": { "type": "relative", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise written from scratch for this knowledge base; the data are invented."
+  }
+}

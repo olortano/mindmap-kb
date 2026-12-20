@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "optimal-quantity",
+  "topicId": "consumer-choice",
+  "title": { "pl": "Optymalna ilość dobra", "en": "Optimal quantity of a good" },
+  "prompt": {
+    "pl": "Konsument ma funkcję użyteczności U(x, y) = x^a · y^b, gdzie a = {{a}} i b = {{b}}. Przeznacza na dobra x i y cały dochód równy {{m}} PLN. Dobro x kosztuje {{px}} PLN za kg i można je kupić w dowolnej ilości, także ułamkowej. Cena dobra y jest stała i dodatnia, a jej wartość nie jest potrzebna do rozwiązania. Oblicz w kg ilość dobra x, która maksymalizuje użyteczność. Podaj wynik z dokładnością do 2 miejsc po przecinku.",
+    "en": "A consumer has the utility function U(x, y) = x^a · y^b, where a = {{a}} and b = {{b}}. The consumer's income is {{m}} PLN, and all of it is spent on goods x and y. Good x costs {{px}} PLN per kg and can be bought in any quantity, including fractions. The price of good y is constant and positive, and its value is not needed for the solution. Calculate, in kg, the quantity of good x that maximizes utility. Give the result to 2 decimal places."
+  },
+  "parameters": [
+    { "name": "a", "type": "int", "min": 1, "max": 4, "step": 1, "unit": "1" },
+    { "name": "b", "type": "int", "min": 1, "max": 4, "step": 1, "unit": "1" },
+    { "name": "m", "type": "int", "min": 120, "max": 600, "step": 30, "unit": "PLN" },
+    { "name": "px", "type": "int", "min": 2, "max": 12, "step": 1, "unit": "PLN/kg" }
+  ],
+  "answer": {
+    "formula": "a / (a + b) * m / px",
+    "unit": "kg",
+    "tolerance": { "type": "relative", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise and parameter ranges written from scratch for this knowledge base; the method is standard introductory microeconomics."
+  }
+}

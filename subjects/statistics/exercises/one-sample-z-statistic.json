@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "one-sample-z-statistic",
+  "topicId": "hypothesis-testing",
+  "title": { "pl": "Statystyka z dla jednej próby", "en": "One-sample z statistic" },
+  "prompt": {
+    "pl": "Masa porcji pakowanych przez automat ma rozkład normalny o znanym odchyleniu standardowym σ = {{sigma}} g. Hipoteza zerowa mówi, że średnia masa w populacji wynosi 500 g. W niezależnie wylosowanej próbie o liczebności n = {{n}} średnia masa jest równa {{xbar}} g. Oblicz wartość statystyki testowej z wraz ze znakiem. Nie zaokrąglaj wyników pośrednich, a wynik końcowy podaj z dokładnością do dwóch miejsc po przecinku.",
+    "en": "The mass of portions packed by a machine is normally distributed with a known standard deviation σ = {{sigma}} g. The null hypothesis states that the population mean mass is 500 g. In an independent random sample of size n = {{n}}, the mean mass is {{xbar}} g. Calculate the value of the test statistic z, including its sign. Do not round intermediate results, and give the final result to two decimal places."
+  },
+  "parameters": [
+    { "name": "xbar", "type": "float", "min": 494, "max": 506, "step": 0.5, "unit": "g" },
+    { "name": "sigma", "type": "int", "min": 10, "max": 20, "step": 1, "unit": "g" },
+    { "name": "n", "type": "int", "min": 16, "max": 64, "step": 4, "unit": "1" }
+  ],
+  "answer": {
+    "formula": "(xbar - 500) / (sigma / sqrt(n))",
+    "unit": "1",
+    "tolerance": { "type": "absolute", "value": 0.02 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise written from scratch for this knowledge base; the data are invented."
+  }
+}

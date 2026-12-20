@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {
+      "id": "demand",
+      "term": { "pl": "popyt", "en": "demand" },
+      "definition": {
+        "pl": "Zależność między ceną dobra a ilością, którą nabywcy chcą i mogą kupić, gdy pozostałe czynniki się nie zmieniają. Ilość odpowiadająca jednej konkretnej cenie to wielkość popytu.",
+        "en": "The relationship between the price of a good and the quantity buyers are willing and able to buy, with other factors held constant. The quantity at one particular price is the quantity demanded."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "equilibrium-price",
+      "term": { "pl": "cena równowagi", "en": "equilibrium price" },
+      "definition": {
+        "pl": "Cena, przy której wielkość popytu równa się wielkości podaży, więc na rynku nie ma ani niedoboru, ani nadwyżki.",
+        "en": "The price at which quantity demanded equals quantity supplied, so the market has neither a shortage nor a surplus."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "shortage",
+      "term": { "pl": "niedobór", "en": "shortage" },
+      "definition": {
+        "pl": "Różnica między wielkością popytu a wielkością podaży przy cenie niższej od ceny równowagi.",
+        "en": "The difference between quantity demanded and quantity supplied at a price below the equilibrium price."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "price-elasticity-of-demand",
+      "term": { "pl": "elastyczność cenowa popytu", "en": "price elasticity of demand" },
+      "definition": {
+        "pl": "Stosunek procentowej zmiany wielkości popytu na dobro do procentowej zmiany jego ceny przy niezmienionych pozostałych czynnikach.",
+        "en": "The ratio of the percentage change in the quantity demanded of a good to the percentage change in its price, with other factors held constant."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "midpoint-formula",
+      "term": { "pl": "wzór łukowy", "en": "midpoint formula" },
+      "definition": {
+        "pl": "Wzór na elastyczność między dwoma punktami krzywej, w którym zmiany ceny i ilości dzieli się przez średnie z wartości początkowej i końcowej. Wynik nie zależy od kierunku zmiany.",
+        "en": "A formula for elasticity between two points of a curve in which the changes in price and quantity are divided by the averages of the initial and final values. The result does not depend on the direction of the change."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "budget-line",
+      "term": { "pl": "linia budżetu", "en": "budget line" },
+      "definition": {
+        "pl": "Zbiór koszyków dwóch dóbr, których zakup przy danych cenach pochłania cały dochód konsumenta. Przy ilości x na osi poziomej jej nachylenie wynosi −px/py.",
+        "en": "The set of bundles of two goods that cost exactly the consumer's whole income at given prices. With the quantity of x on the horizontal axis, its slope is −px/py."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "indifference-curve",
+      "term": { "pl": "krzywa obojętności", "en": "indifference curve" },
+      "definition": {
+        "pl": "Zbiór koszyków dóbr, które konsument ceni jednakowo, czyli takich, które dają mu tę samą użyteczność.",
+        "en": "The set of bundles that a consumer values equally, meaning that they give the same utility."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "marginal-rate-of-substitution",
+      "term": { "pl": "krańcowa stopa substytucji", "en": "marginal rate of substitution" },
+      "definition": {
+        "pl": "Liczba jednostek dobra y, z której konsument jest gotów zrezygnować za dodatkową, bardzo małą jednostkę dobra x, zachowując ten sam poziom użyteczności. Jest równa ilorazowi użyteczności krańcowych MUx/MUy.",
+        "en": "The number of units of good y that a consumer is willing to give up per very small additional unit of good x while keeping the same level of utility. It equals the ratio of marginal utilities MUx/MUy."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "marginal-cost",
+      "term": { "pl": "koszt krańcowy", "en": "marginal cost" },
+      "definition": {
+        "pl": "Przyrost kosztu całkowitego spowodowany wytworzeniem dodatkowej jednostki produktu. Przy gładkiej funkcji kosztu jest to pochodna kosztu całkowitego względem wielkości produkcji.",
+        "en": "The increase in total cost caused by producing one more unit of output. For a smooth cost function it is the derivative of total cost with respect to output."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "average-variable-cost",
+      "term": { "pl": "przeciętny koszt zmienny", "en": "average variable cost" },
+      "definition": {
+        "pl": "Koszt zmienny podzielony przez wielkość produkcji. Gdy cena jest niższa od jego minimum, cenobiorca w krótkim okresie wstrzymuje produkcję.",
+        "en": "Variable cost divided by output. When the price is below its minimum, a price taker shuts down in the short run."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "economic-profit",
+      "term": { "pl": "zysk ekonomiczny", "en": "economic profit" },
+      "definition": {
+        "pl": "Utarg całkowity pomniejszony o koszty jawne i o koszt alternatywny własnych zasobów. Jest mniejszy od zysku księgowego o ten koszt alternatywny.",
+        "en": "Total revenue minus explicit costs and the opportunity cost of the owner's own resources. It is smaller than accounting profit by that opportunity cost."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    },
+    {
+      "id": "break-even-point",
+      "term": { "pl": "próg rentowności", "en": "break-even point" },
+      "definition": {
+        "pl": "Wielkość produkcji, przy której utarg całkowity równa się kosztowi całkowitemu, a zysk wynosi zero. Dla cenobiorcy wybierającego optymalną produkcję odpowiada mu cena równa minimum przeciętnego kosztu całkowitego.",
+        "en": "The output at which total revenue equals total cost and profit is zero. For a price taker producing its optimal output, this happens when the price equals minimum average total cost."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base."
+      }
+    }
+  ]
+}

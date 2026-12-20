@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "hypothesis-testing",
+  "title": { "pl": "Testowanie hipotez", "en": "Hypothesis testing" },
+  "summary": {
+    "pl": "Test statystyczny ocenia, czy dane z próby są na tyle nietypowe przy założeniu hipotezy zerowej, że należy ją odrzucić.",
+    "en": "A statistical test assesses whether sample data are unusual enough under the null hypothesis to justify rejecting it."
+  },
+  "body": {
+    "pl": "Testowanie zaczyna się od dwóch hipotez o populacji. Hipoteza zerowa H₀ podaje konkretną wartość parametru, na przykład μ = 500. Hipoteza alternatywna H₁ opisuje odstępstwo, które chcemy wykryć, na przykład μ ≠ 500. Hipotezy i poziom istotności α ustalamy przed obejrzeniem danych.\n\nDla niezależnych obserwacji o znanym σ, gdy populacja ma rozkład normalny lub n jest duże, używamy statystyki z = (x̄ − μ₀) / (σ / √n), gdzie μ₀ to wartość μ według H₀. Mówi ona, o ile błędów standardowych x̄ różni się od μ₀. Wartość p to prawdopodobieństwo, obliczone przy założeniu prawdziwości H₀, otrzymania wyniku co najmniej tak skrajnego jak zaobserwowany. Hipotezę H₀ odrzucamy, gdy p ≤ α.\n\nPrzykład. Automat powinien pakować porcje o średniej masie 500 g. Masa porcji ma rozkład normalny o znanym σ = 10 g, a średnia z 25 niezależnych porcji wynosi 495,2 g. Błąd standardowy to 10 / √25 = 2 g, więc z = (495,2 − 500) / 2 = −2,4. W teście dwustronnym p ≈ 0,016. Przy α = 0,05 odrzucamy H₀, ponieważ 0,016 < 0,05.\n\nOdrzucenie prawdziwej H₀ to błąd I rodzaju, tutaj o prawdopodobieństwie α. Nieodrzucenie fałszywej H₀ to błąd II rodzaju, o prawdopodobieństwie β. Moc testu, czyli 1 − β, rośnie wraz z liczebnością próby.\n\nWartość p nie jest prawdopodobieństwem, że H₀ jest prawdziwa. Brak podstaw do odrzucenia H₀ nie dowodzi jej prawdziwości, ponieważ mała próba może nie wykryć istniejącej różnicy. W bardzo dużej próbie istotna statystycznie może być nawet różnica bez znaczenia praktycznego.",
+    "en": "Testing starts with two hypotheses about the population. The null hypothesis H₀ gives a specific parameter value, for example μ = 500. The alternative H₁ describes the departure we want to detect, for example μ ≠ 500. We set the hypotheses and the significance level α before seeing the data.\n\nFor independent observations with known σ, when the population is normal or n is large, we use the statistic z = (x̄ − μ₀) / (σ / √n), where μ₀ is the value of μ under H₀. It tells us how many standard errors separate x̄ from μ₀. The p-value is the probability, calculated assuming H₀ is true, of a result at least as extreme as the observed one. We reject H₀ when p ≤ α.\n\nExample. A machine should pack portions with a mean mass of 500 g. Portion mass is normally distributed with known σ = 10 g, and the mean of 25 independent portions is 495.2 g. The standard error is 10 / √25 = 2 g, so z = (495.2 − 500) / 2 = −2.4. In a two-sided test p ≈ 0.016. At α = 0.05 we reject H₀, because 0.016 < 0.05.\n\nRejecting a true H₀ is a type I error, here with probability α. Failing to reject a false H₀ is a type II error, with probability β. The power of the test, 1 − β, grows with the sample size.\n\nThe p-value is not the probability that H₀ is true. Failing to reject H₀ does not prove it, because a small sample may miss an existing difference. In a very large sample, even a practically unimportant difference may be statistically significant."
+  },
+  "glossaryIds": ["null-hypothesis", "significance-level", "p-value", "standard-error"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Explanation and numeric example written from scratch for this knowledge base; the content is standard introductory statistics."
+  }
+}
