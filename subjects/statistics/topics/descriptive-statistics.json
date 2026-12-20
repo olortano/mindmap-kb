@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "descriptive-statistics",
+  "title": { "pl": "Statystyka opisowa", "en": "Descriptive statistics" },
+  "summary": {
+    "pl": "Miary tendencji centralnej i miary rozproszenia streszczają dane z próby i pozwalają oszacować parametry populacji.",
+    "en": "Measures of central tendency and measures of spread summarize sample data and let us estimate population parameters."
+  },
+  "body": {
+    "pl": "Statystyka opisowa streszcza dane za pomocą kilku liczb. Miary tendencji centralnej wskazują, wokół jakiej wartości skupiają się obserwacje, a miary rozproszenia mówią, jak bardzo się one różnią. Populacja to wszystkie jednostki, których dotyczy pytanie, a próba to ich zbadana część. Średnia x̄ i odchylenie standardowe s z próby są oszacowaniami nieznanych wartości μ i σ w populacji.\n\nŚrednia arytmetyczna to suma wartości podzielona przez ich liczbę n. Średnia dwóch połączonych grup to średnia ich średnich ważona liczebnościami grup. Mediana to środkowa wartość uporządkowanych danych, a przy parzystym n średnia dwóch środkowych wartości. Wariancja z próby s² to suma kwadratów odchyleń od x̄ podzielona przez n − 1, ponieważ odchylenia od x̄ zamiast od μ dają zwykle zbyt małą sumę. Dla całej populacji dzielimy przez jej liczebność N. Odchylenie standardowe to pierwiastek z wariancji.\n\nPrzykład. Pięć dojazdów trwało 4, 6, 7, 8 i 15 min. Ich suma to 40, więc średnia wynosi 40 / 5 = 8 min, a mediana 7 min. Odchylenia to −4, −2, −1, 0 i 7, a suma ich kwadratów to 16 + 4 + 1 + 0 + 49 = 70. Stąd s² = 70 / 4 = 17,5 min² oraz s = √17,5 ≈ 4,18 min.\n\nŚrednia jest wrażliwa na wartości skrajne, a mediana jest na nie odporna. Gdyby najdłuższy dojazd trwał 40 min, średnia wzrosłaby do 13 min, a mediana nadal wynosiłaby 7 min. Częstym błędem jest podawanie samej średniej dla danych silnie skośnych. Należy dodać medianę i rozstęp ćwiartkowy.",
+    "en": "Descriptive statistics summarizes data with a few numbers. Measures of central tendency show where the observations cluster, and measures of spread show how much they differ. The population is every unit of interest, and the sample is the part examined. The sample mean x̄ and standard deviation s estimate the unknown population values μ and σ.\n\nThe arithmetic mean is the sum of the values divided by their number n. The mean of two combined groups is the mean of their means weighted by group size. The median is the middle value of the sorted data, or the mean of the two middle values when n is even. The sample variance s² is the sum of squared deviations from x̄ divided by n − 1, because deviations from x̄ instead of μ usually give too small a sum. For a population we divide by its size N. The standard deviation is the square root of the variance.\n\nExample. Five trips took 4, 6, 7, 8 and 15 min. Their sum is 40, so the mean is 40 / 5 = 8 min, and the median is 7 min. The deviations are −4, −2, −1, 0 and 7, and their squares sum to 16 + 4 + 1 + 0 + 49 = 70. Hence s² = 70 / 4 = 17.5 min² and s = √17.5 ≈ 4.18 min.\n\nThe mean is sensitive to extreme values, and the median resists them. If the longest trip took 40 min, the mean would be 13 min and the median still 7 min. A common mistake is to report only the mean for strongly skewed data. Add the median and the interquartile range."
+  },
+  "glossaryIds": ["median", "variance", "standard-deviation"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Explanation and numeric example written from scratch for this knowledge base; the content is standard introductory statistics."
+  }
+}

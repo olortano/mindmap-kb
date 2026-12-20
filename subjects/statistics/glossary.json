@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {
+      "id": "median",
+      "term": { "pl": "mediana", "en": "median" },
+      "definition": {
+        "pl": "Wartość środkowa danych uporządkowanych rosnąco, a przy parzystej liczbie obserwacji średnia dwóch wartości środkowych. Co najmniej połowa obserwacji jest od niej nie większa i co najmniej połowa nie mniejsza.",
+        "en": "The middle value of data sorted in ascending order, or the mean of the two middle values when the number of observations is even. At least half of the observations are no greater than it, and at least half are no less."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "variance",
+      "term": { "pl": "wariancja", "en": "variance" },
+      "definition": {
+        "pl": "Miara rozproszenia równa średniemu kwadratowi odchylenia od średniej populacji. Z próby szacuje się ją, dzieląc sumę kwadratów odchyleń od średniej z próby przez n − 1.",
+        "en": "A measure of spread equal to the mean squared deviation from the population mean. It is estimated from a sample by dividing the sum of squared deviations from the sample mean by n − 1."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "standard-deviation",
+      "term": { "pl": "odchylenie standardowe", "en": "standard deviation" },
+      "definition": {
+        "pl": "Pierwiastek kwadratowy z wariancji. Opisuje typową odległość pojedynczych obserwacji od średniej i ma tę samą jednostkę co dane.",
+        "en": "The square root of the variance. It describes the typical distance of individual observations from the mean and has the same unit as the data."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "random-variable",
+      "term": { "pl": "zmienna losowa", "en": "random variable" },
+      "definition": {
+        "pl": "Funkcja, która każdemu wynikowi doświadczenia losowego przypisuje liczbę.",
+        "en": "A function that assigns a number to each outcome of a random experiment."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "expected-value",
+      "term": { "pl": "wartość oczekiwana", "en": "expected value" },
+      "definition": {
+        "pl": "Średnia wartości zmiennej losowej ważona ich prawdopodobieństwami, a dla zmiennej ciągłej gęstością. Do tej liczby zbliża się średnia z wielu niezależnych powtórzeń doświadczenia.",
+        "en": "The mean of the values of a random variable weighted by their probabilities, or by the density for a continuous variable. The average of many independent repetitions of the experiment approaches this number."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "binomial-distribution",
+      "term": { "pl": "rozkład dwumianowy", "en": "binomial distribution" },
+      "definition": {
+        "pl": "Rozkład liczby sukcesów w ustalonej liczbie niezależnych prób, z których każda kończy się sukcesem z tym samym prawdopodobieństwem.",
+        "en": "The distribution of the number of successes in a fixed number of independent trials, each with the same probability of success."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "normal-distribution",
+      "term": { "pl": "rozkład normalny", "en": "normal distribution" },
+      "definition": {
+        "pl": "Ciągły rozkład o symetrycznej gęstości w kształcie dzwonu, w pełni określony przez średnią μ i odchylenie standardowe σ.",
+        "en": "A continuous distribution with a symmetric, bell-shaped density, fully determined by its mean μ and standard deviation σ."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "standard-error",
+      "term": { "pl": "błąd standardowy", "en": "standard error" },
+      "definition": {
+        "pl": "Odchylenie standardowe estymatora, na przykład średniej z próby, w wielokrotnie losowanych próbach. Dla średniej z n niezależnych obserwacji wynosi σ / √n.",
+        "en": "The standard deviation of an estimator, such as the sample mean, over repeated samples. For the mean of n independent observations it equals σ / √n."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "confidence-level",
+      "term": { "pl": "poziom ufności", "en": "confidence level" },
+      "definition": {
+        "pl": "Odsetek przedziałów ufności, które zawierałyby prawdziwą wartość parametru, gdyby tę samą procedurę stosować do wielu niezależnych prób. Nie jest to prawdopodobieństwo, że parametr leży w jednym, już obliczonym przedziale.",
+        "en": "The proportion of confidence intervals that would contain the true value of the parameter if the same procedure were applied to many independent samples. It is not the probability that the parameter lies in one interval already computed."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "null-hypothesis",
+      "term": { "pl": "hipoteza zerowa", "en": "null hypothesis" },
+      "definition": {
+        "pl": "Sprawdzane w teście założenie o populacji, zwykle mówiące o braku różnicy lub o konkretnej wartości parametru. Test może dać podstawy do jej odrzucenia, ale nie dowodzi jej prawdziwości.",
+        "en": "The assumption about the population that a test examines, usually stating no difference or a specific value of a parameter. A test can give grounds for rejecting it but does not prove it true."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "significance-level",
+      "term": { "pl": "poziom istotności", "en": "significance level" },
+      "definition": {
+        "pl": "Ustalone przed badaniem największe dopuszczalne prawdopodobieństwo odrzucenia prawdziwej hipotezy zerowej, czyli popełnienia błędu I rodzaju.",
+        "en": "The largest acceptable probability, set before the study, of rejecting a true null hypothesis, which is a type I error."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    },
+    {
+      "id": "p-value",
+      "term": { "pl": "wartość p", "en": "p-value" },
+      "definition": {
+        "pl": "Prawdopodobieństwo, obliczone przy założeniu prawdziwości hipotezy zerowej, otrzymania wyniku co najmniej tak skrajnego jak zaobserwowany. Nie jest to prawdopodobieństwo, że hipoteza zerowa jest prawdziwa.",
+        "en": "The probability, calculated on the assumption that the null hypothesis is true, of a result at least as extreme as the one observed. It is not the probability that the null hypothesis is true."
+      },
+      "sourceRef": {
+        "type": "own-words",
+        "note": "Definition written from scratch for this knowledge base; the concept is standard introductory statistics."
+      }
+    }
+  ]
+}

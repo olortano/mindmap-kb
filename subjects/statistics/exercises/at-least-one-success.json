@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "at-least-one-success",
+  "topicId": "probability-distributions",
+  "title": { "pl": "Co najmniej jeden sukces", "en": "At least one success" },
+  "prompt": {
+    "pl": "Doświadczenie składa się z niezależnych prób, a ich liczba wynosi {{n}}. Każda próba kończy się sukcesem z tym samym prawdopodobieństwem {{p}}. Oblicz prawdopodobieństwo uzyskania co najmniej jednego sukcesu. Podaj wynik jako liczbę od 0 do 1, z dokładnością do czterech miejsc po przecinku.",
+    "en": "An experiment consists of independent trials, and their number is {{n}}. Each trial ends in success with the same probability {{p}}. Calculate the probability of getting at least one success. Give the result as a number from 0 to 1, to four decimal places."
+  },
+  "parameters": [
+    { "name": "n", "type": "int", "min": 2, "max": 10, "step": 1, "unit": "1" },
+    { "name": "p", "type": "float", "min": 0.05, "max": 0.3, "step": 0.05, "unit": "1" }
+  ],
+  "answer": {
+    "formula": "1 - (1 - p) ^ n",
+    "unit": "1",
+    "tolerance": { "type": "relative", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise written from scratch for this knowledge base."
+  }
+}

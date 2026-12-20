@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "margin-of-error-known-sigma",
+  "topicId": "confidence-intervals",
+  "title": { "pl": "Margines błędu przy znanym σ", "en": "Margin of error with known σ" },
+  "prompt": {
+    "pl": "Masa owoców pewnej odmiany ma rozkład normalny o znanym odchyleniu standardowym σ = {{sigma}} g. Wylosowano niezależnie próbę owoców o liczebności n = {{n}}. Oblicz margines błędu przedziału ufności dla średniej masy w populacji na poziomie ufności 95%. Przyjmij wartość krytyczną 1,96. Podaj wynik w gramach, z dokładnością do dwóch miejsc po przecinku.",
+    "en": "The mass of fruit of a certain variety is normally distributed with a known standard deviation σ = {{sigma}} g. An independent random sample of size n = {{n}} was drawn. Calculate the margin of error of the confidence interval for the population mean mass at the 95% confidence level. Use the critical value 1.96. Give the result in grams, to two decimal places."
+  },
+  "parameters": [
+    { "name": "sigma", "type": "int", "min": 5, "max": 20, "step": 1, "unit": "g" },
+    { "name": "n", "type": "int", "min": 20, "max": 200, "step": 10, "unit": "1" }
+  ],
+  "answer": {
+    "formula": "1.96 * sigma / sqrt(n)",
+    "unit": "g",
+    "tolerance": { "type": "relative", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise written from scratch for this knowledge base; the data are invented."
+  }
+}

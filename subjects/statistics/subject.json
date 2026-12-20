@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "statistics",
+  "title": { "pl": "Statystyka", "en": "Statistics" },
+  "description": {
+    "pl": "Opis danych, rozkłady prawdopodobieństwa oraz wnioskowanie o populacji na podstawie próby.",
+    "en": "Describing data, probability distributions, and drawing conclusions about a population from a sample."
+  },
+  "mindMap": {
+    "nodes": [
+      {
+        "id": "statistics-root",
+        "label": { "pl": "Statystyka", "en": "Statistics" },
+        "parentId": null
+      },
+      {
+        "id": "descriptive-statistics",
+        "label": { "pl": "Statystyka opisowa", "en": "Descriptive statistics" },
+        "parentId": "statistics-root",
+        "topicId": "descriptive-statistics"
+      },
+      {
+        "id": "central-tendency",
+        "label": { "pl": "Miary tendencji centralnej", "en": "Measures of central tendency" },
+        "parentId": "descriptive-statistics"
+      },
+      {
+        "id": "mean-outliers",
+        "label": { "pl": "Średnia wrażliwa na wartości odstające", "en": "Mean shifts with outliers" },
+        "parentId": "central-tendency"
+      },
+      {
+        "id": "median-robust",
+        "label": { "pl": "Mediana odporna na wartości skrajne", "en": "Median resists extreme values" },
+        "parentId": "central-tendency"
+      },
+      {
+        "id": "combined-groups",
+        "label": { "pl": "Średnia łączna ważona liczebnościami", "en": "Combined mean weights group sizes" },
+        "parentId": "central-tendency"
+      },
+      {
+        "id": "spread",
+        "label": { "pl": "Miary rozproszenia", "en": "Measures of spread" },
+        "parentId": "descriptive-statistics"
+      },
+      {
+        "id": "variance-units",
+        "label": { "pl": "Wariancja w jednostkach do kwadratu", "en": "Variance has squared units" },
+        "parentId": "spread"
+      },
+      {
+        "id": "deviation-units",
+        "label": { "pl": "Odchylenie standardowe w jednostkach danych", "en": "Standard deviation keeps data units" },
+        "parentId": "spread"
+      },
+      {
+        "id": "quartile-range",
+        "label": { "pl": "Rozstęp ćwiartkowy Q3−Q1", "en": "Interquartile range Q3−Q1" },
+        "parentId": "spread"
+      },
+      {
+        "id": "population-sample",
+        "label": { "pl": "Populacja a próba", "en": "Population versus sample" },
+        "parentId": "descriptive-statistics"
+      },
+      {
+        "id": "population-divisor",
+        "label": { "pl": "Dzielnik N w wariancji populacji", "en": "Population variance divides by N" },
+        "parentId": "population-sample"
+      },
+      {
+        "id": "sample-divisor",
+        "label": { "pl": "Dzielnik n−1 w wariancji próby", "en": "Sample variance divides by n−1" },
+        "parentId": "population-sample"
+      },
+      {
+        "id": "probability-distributions",
+        "label": { "pl": "Rozkłady prawdopodobieństwa", "en": "Probability distributions" },
+        "parentId": "statistics-root",
+        "topicId": "probability-distributions"
+      },
+      {
+        "id": "random-variables",
+        "label": { "pl": "Zmienne losowe", "en": "Random variables" },
+        "parentId": "probability-distributions"
+      },
+      {
+        "id": "probability-sum",
+        "label": { "pl": "Suma prawdopodobieństw równa 1", "en": "Probabilities sum to 1" },
+        "parentId": "random-variables"
+      },
+      {
+        "id": "density-area",
+        "label": { "pl": "Pole pod gęstością to prawdopodobieństwo", "en": "Area under density is probability" },
+        "parentId": "random-variables"
+      },
+      {
+        "id": "long-run-average",
+        "label": { "pl": "Wartość oczekiwana jako średnia długookresowa", "en": "Expected value as long-run average" },
+        "parentId": "random-variables"
+      },
+      {
+        "id": "binomial",
+        "label": { "pl": "Rozkład dwumianowy", "en": "Binomial distribution" },
+        "parentId": "probability-distributions"
+      },
+      {
+        "id": "binomial-conditions",
+        "label": { "pl": "Niezależne próby, stałe p", "en": "Independent trials, constant p" },
+        "parentId": "binomial"
+      },
+      {
+        "id": "binomial-mean",
+        "label": { "pl": "Średnia liczba sukcesów n·p", "en": "Mean number of successes n·p" },
+        "parentId": "binomial"
+      },
+      {
+        "id": "binomial-variance",
+        "label": { "pl": "Wariancja n·p·(1−p)", "en": "Variance n·p·(1−p)" },
+        "parentId": "binomial"
+      },
+      {
+        "id": "normal",
+        "label": { "pl": "Rozkład normalny", "en": "Normal distribution" },
+        "parentId": "probability-distributions"
+      },
+      {
+        "id": "normal-symmetry",
+        "label": { "pl": "Symetria względem średniej μ", "en": "Symmetry about the mean μ" },
+        "parentId": "normal"
+      },
+      {
+        "id": "two-sigma-range",
+        "label": { "pl": "Około 95% w granicach μ±2σ", "en": "About 95% within μ±2σ" },
+        "parentId": "normal"
+      },
+      {
+        "id": "standardization",
+        "label": { "pl": "Standaryzacja z = (x−μ)/σ", "en": "Standardization z = (x−μ)/σ" },
+        "parentId": "normal"
+      },
+      {
+        "id": "confidence-intervals",
+        "label": { "pl": "Przedziały ufności", "en": "Confidence intervals" },
+        "parentId": "statistics-root",
+        "topicId": "confidence-intervals"
+      },
+      {
+        "id": "error-of-mean",
+        "label": { "pl": "Błąd standardowy średniej", "en": "Standard error of the mean" },
+        "parentId": "confidence-intervals"
+      },
+      {
+        "id": "spread-of-means",
+        "label": { "pl": "Rozproszenie średnich z wielu prób", "en": "Spread of means across samples" },
+        "parentId": "error-of-mean"
+      },
+      {
+        "id": "root-n-rule",
+        "label": { "pl": "Równy σ/√n przy niezależnych obserwacjach", "en": "Equals σ/√n for independent observations" },
+        "parentId": "error-of-mean"
+      },
+      {
+        "id": "interval-construction",
+        "label": { "pl": "Budowa przedziału", "en": "Interval construction" },
+        "parentId": "confidence-intervals"
+      },
+      {
+        "id": "margin-of-error",
+        "label": { "pl": "x̄ ± margines błędu", "en": "x̄ ± margin of error" },
+        "parentId": "interval-construction"
+      },
+      {
+        "id": "critical-value",
+        "label": { "pl": "Wartość krytyczna 1,96 dla 95%", "en": "Critical value 1.96 for 95%" },
+        "parentId": "interval-construction"
+      },
+      {
+        "id": "t-distribution",
+        "label": { "pl": "Rozkład t przy nieznanym σ", "en": "t distribution for unknown σ" },
+        "parentId": "interval-construction"
+      },
+      {
+        "id": "interval-interpretation",
+        "label": { "pl": "Interpretacja i założenia", "en": "Interpretation and assumptions" },
+        "parentId": "confidence-intervals"
+      },
+      {
+        "id": "repeated-samples",
+        "label": { "pl": "Poziom ufności opisuje procedurę", "en": "Confidence level describes the procedure" },
+        "parentId": "interval-interpretation"
+      },
+      {
+        "id": "central-limit-theorem",
+        "label": { "pl": "Centralne twierdzenie graniczne, duże n", "en": "Central limit theorem, large n" },
+        "parentId": "interval-interpretation"
+      },
+      {
+        "id": "fourfold-sample",
+        "label": { "pl": "Czterokrotna próba, połowa marginesu", "en": "Fourfold sample, half the margin" },
+        "parentId": "interval-interpretation"
+      },
+      {
+        "id": "hypothesis-testing",
+        "label": { "pl": "Testowanie hipotez", "en": "Hypothesis testing" },
+        "parentId": "statistics-root",
+        "topicId": "hypothesis-testing"
+      },
+      {
+        "id": "hypotheses-and-statistic",
+        "label": { "pl": "Hipotezy i statystyka testowa", "en": "Hypotheses and test statistic" },
+        "parentId": "hypothesis-testing"
+      },
+      {
+        "id": "null-equality",
+        "label": { "pl": "H₀ zawiera znak równości", "en": "H₀ contains the equality" },
+        "parentId": "hypotheses-and-statistic"
+      },
+      {
+        "id": "alternative-in-advance",
+        "label": { "pl": "H₁ ustalona przed obejrzeniem danych", "en": "H₁ chosen before seeing data" },
+        "parentId": "hypotheses-and-statistic"
+      },
+      {
+        "id": "z-statistic",
+        "label": { "pl": "Statystyka z w błędach standardowych", "en": "z counts standard errors" },
+        "parentId": "hypotheses-and-statistic"
+      },
+      {
+        "id": "p-value-decision",
+        "label": { "pl": "Wartość p i decyzja", "en": "p-value and decision" },
+        "parentId": "hypothesis-testing"
+      },
+      {
+        "id": "p-under-null",
+        "label": { "pl": "p liczone przy prawdziwej H₀", "en": "p calculated under true H₀" },
+        "parentId": "p-value-decision"
+      },
+      {
+        "id": "rejection-rule",
+        "label": { "pl": "Odrzucenie H₀, gdy p≤α", "en": "Reject H₀ when p≤α" },
+        "parentId": "p-value-decision"
+      },
+      {
+        "id": "no-proof-of-null",
+        "label": { "pl": "Brak odrzucenia nie dowodzi H₀", "en": "Non-rejection does not prove H₀" },
+        "parentId": "p-value-decision"
+      },
+      {
+        "id": "errors-and-power",
+        "label": { "pl": "Błędy i moc testu", "en": "Errors and power" },
+        "parentId": "hypothesis-testing"
+      },
+      {
+        "id": "type-one-error",
+        "label": { "pl": "Błąd I rodzaju, prawdopodobieństwo α", "en": "Type I error, probability α" },
+        "parentId": "errors-and-power"
+      },
+      {
+        "id": "type-two-error",
+        "label": { "pl": "Błąd II rodzaju, prawdopodobieństwo β", "en": "Type II error, probability β" },
+        "parentId": "errors-and-power"
+      },
+      {
+        "id": "test-power",
+        "label": { "pl": "Moc 1−β rośnie z n", "en": "Power 1−β grows with n" },
+        "parentId": "errors-and-power"
+      }
+    ]
+  }
+}

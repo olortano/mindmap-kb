@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "confidence-intervals",
+  "title": { "pl": "Przedziały ufności", "en": "Confidence intervals" },
+  "summary": {
+    "pl": "Przedział ufności podaje oszacowanie parametru populacji wraz z marginesem błędu wynikającym z losowości próby.",
+    "en": "A confidence interval gives an estimate of a population parameter together with a margin of error that reflects random sampling."
+  },
+  "body": {
+    "pl": "Średnia z próby x̄ jest oszacowaniem nieznanej średniej populacji μ, ale inna próba dałaby inną średnią. Tę zmienność mierzy błąd standardowy. Dla n niezależnych obserwacji o odchyleniu standardowym σ wynosi on σ / √n. Odchylenie standardowe opisuje rozproszenie obserwacji, a błąd standardowy rozproszenie średnich z wielu prób.\n\nGdy σ jest znane, przedział ufności dla μ na poziomie ufności 95% ma postać x̄ ± 1,96 · σ / √n. Liczba 1,96 to wartość krytyczna, a 1,96 · σ / √n to margines błędu. Wzór jest dokładny dla populacji o rozkładzie normalnym. W innych przypadkach jest przybliżeniem opartym na centralnym twierdzeniu granicznym, które wymaga niezależnych obserwacji z jednego rozkładu, skończonej wariancji i dużego n. Gdy σ jest nieznane, używamy odchylenia standardowego s z próby i wartości krytycznej rozkładu t o n − 1 stopniach swobody.\n\nPrzykład. Masa jabłek w sadzie ma rozkład normalny o znanym σ = 12 g. Średnia masa 36 niezależnie wylosowanych jabłek to 150 g. Błąd standardowy wynosi 12 / √36 = 2 g, a margines błędu 1,96 · 2 = 3,92 g. Przedział sięga od 150 − 3,92 = 146,08 g do 150 + 3,92 = 153,92 g.\n\nPoziom ufności 95% opisuje procedurę. Gdyby wylosować wiele prób i z każdej zbudować przedział, około 95% przedziałów zawierałoby μ. Błędem jest stwierdzenie, że μ leży w obliczonym przedziale z prawdopodobieństwem 95%, ponieważ μ jest stałą liczbą, a przedział albo ją zawiera, albo nie. Zmniejszenie marginesu błędu o połowę wymaga próby 4 razy większej.",
+    "en": "The sample mean x̄ estimates the unknown population mean μ, but another sample would give another mean. The standard error measures this variability. For n independent observations with standard deviation σ, it equals σ / √n. The standard deviation describes the spread of observations, and the standard error the spread of means across samples.\n\nWhen σ is known, the 95% confidence interval for μ is x̄ ± 1.96 · σ / √n. Here 1.96 is the critical value, and 1.96 · σ / √n is the margin of error. The formula is exact for a normal population. Otherwise it is an approximation based on the central limit theorem, which requires independent observations from one distribution, a finite variance and a large n. When σ is unknown, we use the sample standard deviation s and the critical value of the t distribution with n − 1 degrees of freedom.\n\nExample. Apple mass in an orchard is normally distributed with known σ = 12 g. The mean of 36 independently drawn apples is 150 g. The standard error is 12 / √36 = 2 g, and the margin of error is 1.96 · 2 = 3.92 g. The interval runs from 150 − 3.92 = 146.08 g to 150 + 3.92 = 153.92 g.\n\nThe 95% confidence level describes the procedure. If we drew many samples and built an interval from each, about 95% of the intervals would contain μ. It is wrong to say that μ lies in a computed interval with probability 95%, because μ is a fixed number and the interval either contains it or does not. Halving the margin of error requires a sample 4 times as large."
+  },
+  "glossaryIds": ["standard-error", "confidence-level", "standard-deviation", "normal-distribution"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Explanation and numeric example written from scratch for this knowledge base; the content is standard introductory statistics."
+  }
+}
