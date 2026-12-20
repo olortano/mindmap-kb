@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "price-elasticity",
+  "title": { "pl": "Elastyczność cenowa popytu", "en": "Price elasticity of demand" },
+  "summary": {
+    "pl": "Elastyczność cenowa popytu porównuje procentową zmianę wielkości popytu z procentową zmianą ceny, która ją wywołała.",
+    "en": "Price elasticity of demand compares the percentage change in quantity demanded with the percentage change in price that caused it."
+  },
+  "body": {
+    "pl": "Elastyczność cenowa popytu E mówi, o ile procent zmieni się w przybliżeniu wielkość popytu, gdy cena wzrośnie o 1%, a pozostałe czynniki się nie zmienią. Zwykle E jest ujemna, dlatego siłę reakcji ocenia się po wartości bezwzględnej. Dla |E| > 1 popyt jest elastyczny, a dla |E| < 1 nieelastyczny. Reakcja jest silniejsza, gdy dobro ma bliskie substytuty i gdy nabywcy mają więcej czasu na dostosowanie.\n\nWzór punktowy E = (dQ/dP) · (P/Q) opisuje reakcję w jednym punkcie krzywej. Między dwoma punktami stosujemy wzór łukowy E = (ΔQ/Qśr) / (ΔP/Pśr), gdzie Qśr i Pśr to średnie z wartości początkowej i końcowej. Dzięki temu podwyżka i obniżka między tymi samymi punktami dają ten sam wynik.\n\nCena biletu do kina rośnie z 8 do 12 PLN, a dzienna sprzedaż spada ze 110 do 90 biletów. Średnia ilość wynosi 100, a średnia cena 10 PLN. Względna zmiana ilości to −20/100 = −0,2, a względna zmiana ceny 4/10 = 0,4. Stąd E = −0,2/0,4 = −0,5 i popyt na tym odcinku jest nieelastyczny. Utarg rośnie z 8 · 110 = 880 PLN do 12 · 90 = 1080 PLN, ponieważ ilość zmalała względnie słabiej, niż wzrosła cena.\n\nElastyczności nie wolno mylić z nachyleniem. Oba punkty leżą na prostej Q = 150 − 5P, dla której pochodna dQ/dP = −5 jest wszędzie taka sama. Elastyczność punktowa mimo to się zmienia. Przy cenie 8 PLN wynosi −5 · 8/110 ≈ −0,36, a przy cenie 20 PLN już −5 · 20/50 = −2. Wyniku dla jednego odcinka krzywej nie należy więc przenosić na inny poziom cen.",
+    "en": "Price elasticity of demand E tells us by roughly what percentage quantity demanded changes when the price rises by 1% and other factors stay constant. E is usually negative, so its absolute value measures the strength of the response. For |E| > 1 demand is elastic, and for |E| < 1 it is inelastic. The response is stronger when the good has close substitutes and buyers have more time to adjust.\n\nThe point formula E = (dQ/dP) · (P/Q) describes the response at one point of the curve. Between two points we use the midpoint formula E = (ΔQ/Qavg) / (ΔP/Pavg), where Qavg and Pavg are averages of the initial and final values. A price rise and a price cut between the same points therefore give the same result.\n\nA cinema ticket's price rises from 8 to 12 PLN, and daily sales fall from 110 to 90 tickets. The average quantity is 100 and the average price 10 PLN. The relative change in quantity is −20/100 = −0.2, and in price 4/10 = 0.4. Hence E = −0.2/0.4 = −0.5 and demand is inelastic over this range. Revenue rises from 8 · 110 = 880 PLN to 12 · 90 = 1080 PLN, because quantity fell proportionally less than the price rose.\n\nDo not confuse elasticity with slope. Both points lie on the line Q = 150 − 5P, where the derivative dQ/dP = −5 is the same everywhere. Point elasticity still varies. At 8 PLN it is −5 · 8/110 ≈ −0.36, and at 20 PLN −5 · 20/50 = −2. A result for one section of the curve does not carry over to another price level."
+  },
+  "glossaryIds": ["demand", "price-elasticity-of-demand", "midpoint-formula"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Explanation and numeric example written from scratch for this knowledge base; the content is standard introductory microeconomics."
+  }
+}

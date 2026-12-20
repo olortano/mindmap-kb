@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "microeconomics",
+  "title": { "pl": "Mikroekonomia", "en": "Microeconomics" },
+  "description": {
+    "pl": "Jak konsumenci i przedsiębiorstwa podejmują decyzje i jak na rynku konkurencyjnym ustala się cena.",
+    "en": "How consumers and firms make decisions and how a price is set in a competitive market."
+  },
+  "mindMap": {
+    "nodes": [
+      {
+        "id": "microeconomics-root",
+        "label": { "pl": "Mikroekonomia", "en": "Microeconomics" },
+        "parentId": null
+      },
+      {
+        "id": "supply-and-demand",
+        "label": { "pl": "Popyt i podaż", "en": "Supply and demand" },
+        "parentId": "microeconomics-root",
+        "topicId": "supply-and-demand"
+      },
+      {
+        "id": "demand-curve",
+        "label": { "pl": "Krzywa popytu", "en": "Demand curve" },
+        "parentId": "supply-and-demand"
+      },
+      {
+        "id": "price-moves-along-demand",
+        "label": { "pl": "Cena zmienia wielkość popytu", "en": "Price changes quantity demanded" },
+        "parentId": "demand-curve"
+      },
+      {
+        "id": "income-shifts-demand",
+        "label": { "pl": "Zmiana dochodu przesuwa krzywą popytu", "en": "Income change shifts demand curve" },
+        "parentId": "demand-curve"
+      },
+      {
+        "id": "cheaper-substitute",
+        "label": { "pl": "Tańszy substytut zmniejsza popyt", "en": "Cheaper substitute lowers demand" },
+        "parentId": "demand-curve"
+      },
+      {
+        "id": "supply-curve",
+        "label": { "pl": "Krzywa podaży", "en": "Supply curve" },
+        "parentId": "supply-and-demand"
+      },
+      {
+        "id": "price-moves-along-supply",
+        "label": { "pl": "Cena zmienia wielkość podaży", "en": "Price changes quantity supplied" },
+        "parentId": "supply-curve"
+      },
+      {
+        "id": "input-costs-cut-supply",
+        "label": { "pl": "Droższe surowce zmniejszają podaż", "en": "Costlier inputs reduce supply" },
+        "parentId": "supply-curve"
+      },
+      {
+        "id": "technology-raises-supply",
+        "label": { "pl": "Lepsza technologia zwiększa podaż", "en": "Better technology increases supply" },
+        "parentId": "supply-curve"
+      },
+      {
+        "id": "market-equilibrium",
+        "label": { "pl": "Równowaga rynkowa", "en": "Market equilibrium" },
+        "parentId": "supply-and-demand"
+      },
+      {
+        "id": "equilibrium-condition",
+        "label": { "pl": "Warunek równowagi Qd = Qs", "en": "Equilibrium condition Qd = Qs" },
+        "parentId": "market-equilibrium"
+      },
+      {
+        "id": "price-too-low",
+        "label": { "pl": "Cena poniżej równowagi tworzy niedobór", "en": "Price below equilibrium creates shortage" },
+        "parentId": "market-equilibrium"
+      },
+      {
+        "id": "price-too-high",
+        "label": { "pl": "Cena powyżej równowagi tworzy nadwyżkę", "en": "Price above equilibrium creates surplus" },
+        "parentId": "market-equilibrium"
+      },
+      {
+        "id": "price-elasticity",
+        "label": { "pl": "Elastyczność cenowa popytu", "en": "Price elasticity of demand" },
+        "parentId": "microeconomics-root",
+        "topicId": "price-elasticity"
+      },
+      {
+        "id": "measuring-elasticity",
+        "label": { "pl": "Pomiar elastyczności", "en": "Measuring elasticity" },
+        "parentId": "price-elasticity"
+      },
+      {
+        "id": "midpoint-uses-averages",
+        "label": { "pl": "Wzór łukowy używa średnich", "en": "Midpoint formula uses averages" },
+        "parentId": "measuring-elasticity"
+      },
+      {
+        "id": "point-uses-derivative",
+        "label": { "pl": "Wzór punktowy używa pochodnej", "en": "Point formula uses derivative" },
+        "parentId": "measuring-elasticity"
+      },
+      {
+        "id": "slope-is-not-elasticity",
+        "label": { "pl": "Nachylenie to nie elastyczność", "en": "Slope is not elasticity" },
+        "parentId": "measuring-elasticity"
+      },
+      {
+        "id": "elasticity-and-revenue",
+        "label": { "pl": "Elastyczność a utarg", "en": "Elasticity and revenue" },
+        "parentId": "price-elasticity"
+      },
+      {
+        "id": "price-rise-inelastic",
+        "label": { "pl": "Nieelastyczny popyt, podwyżka zwiększa utarg", "en": "Inelastic, price rise lifts revenue" },
+        "parentId": "elasticity-and-revenue"
+      },
+      {
+        "id": "price-rise-elastic",
+        "label": { "pl": "Elastyczny popyt, podwyżka zmniejsza utarg", "en": "Elastic, price rise cuts revenue" },
+        "parentId": "elasticity-and-revenue"
+      },
+      {
+        "id": "unit-elastic-revenue",
+        "label": { "pl": "Liniowy popyt, maksimum utargu przy |E| = 1", "en": "Linear demand, peak revenue at |E| = 1" },
+        "parentId": "elasticity-and-revenue"
+      },
+      {
+        "id": "elasticity-determinants",
+        "label": { "pl": "Od czego zależy elastyczność", "en": "What determines elasticity" },
+        "parentId": "price-elasticity"
+      },
+      {
+        "id": "close-substitutes",
+        "label": { "pl": "Bliskie substytuty zwiększają elastyczność", "en": "Close substitutes raise elasticity" },
+        "parentId": "elasticity-determinants"
+      },
+      {
+        "id": "time-horizon",
+        "label": { "pl": "Dłuższy czas zwiększa elastyczność", "en": "Longer time raises elasticity" },
+        "parentId": "elasticity-determinants"
+      },
+      {
+        "id": "budget-share",
+        "label": { "pl": "Drobny wydatek zmniejsza elastyczność", "en": "Small budget share lowers elasticity" },
+        "parentId": "elasticity-determinants"
+      },
+      {
+        "id": "consumer-choice",
+        "label": { "pl": "Wybór konsumenta", "en": "Consumer choice" },
+        "parentId": "microeconomics-root",
+        "topicId": "consumer-choice"
+      },
+      {
+        "id": "budget-constraint",
+        "label": { "pl": "Ograniczenie budżetowe", "en": "Budget constraint" },
+        "parentId": "consumer-choice"
+      },
+      {
+        "id": "budget-slope",
+        "label": { "pl": "Nachylenie linii budżetu −px/py", "en": "Budget line slope −px/py" },
+        "parentId": "budget-constraint"
+      },
+      {
+        "id": "income-shifts-budget",
+        "label": { "pl": "Dochód przesuwa linię budżetu równolegle", "en": "Income causes parallel budget shift" },
+        "parentId": "budget-constraint"
+      },
+      {
+        "id": "price-rotates-budget",
+        "label": { "pl": "Zmiana ceny obraca linię budżetu", "en": "Price change rotates budget line" },
+        "parentId": "budget-constraint"
+      },
+      {
+        "id": "preferences-and-utility",
+        "label": { "pl": "Preferencje i użyteczność", "en": "Preferences and utility" },
+        "parentId": "consumer-choice"
+      },
+      {
+        "id": "curves-never-cross",
+        "label": { "pl": "Krzywe obojętności się nie przecinają", "en": "Indifference curves never cross" },
+        "parentId": "preferences-and-utility"
+      },
+      {
+        "id": "diminishing-mrs",
+        "label": { "pl": "Krzywa wypukła oznacza malejącą MRS", "en": "Convex curve means diminishing MRS" },
+        "parentId": "preferences-and-utility"
+      },
+      {
+        "id": "ordinal-utility",
+        "label": { "pl": "Użyteczność tylko porządkuje koszyki", "en": "Utility only ranks bundles" },
+        "parentId": "preferences-and-utility"
+      },
+      {
+        "id": "consumer-optimum",
+        "label": { "pl": "Optimum konsumenta", "en": "Consumer optimum" },
+        "parentId": "consumer-choice"
+      },
+      {
+        "id": "tangency-condition",
+        "label": { "pl": "Warunek styczności MRS = px/py", "en": "Tangency condition MRS = px/py" },
+        "parentId": "consumer-optimum"
+      },
+      {
+        "id": "utility-per-money",
+        "label": { "pl": "Równe ilorazy MUx/px i MUy/py", "en": "Equal ratios MUx/px and MUy/py" },
+        "parentId": "consumer-optimum"
+      },
+      {
+        "id": "corner-solution",
+        "label": { "pl": "Doskonałe substytuty dają rozwiązanie brzegowe", "en": "Perfect substitutes give corner solution" },
+        "parentId": "consumer-optimum"
+      },
+      {
+        "id": "costs-and-profit",
+        "label": { "pl": "Koszty i zysk", "en": "Costs and profit" },
+        "parentId": "microeconomics-root",
+        "topicId": "costs-and-profit"
+      },
+      {
+        "id": "short-run-costs",
+        "label": { "pl": "Koszty w krótkim okresie", "en": "Short-run costs" },
+        "parentId": "costs-and-profit"
+      },
+      {
+        "id": "fixed-cost",
+        "label": { "pl": "Koszt stały nawet bez produkcji", "en": "Fixed cost even without output" },
+        "parentId": "short-run-costs"
+      },
+      {
+        "id": "marginal-cost-derivative",
+        "label": { "pl": "Koszt krańcowy jako pochodna TC", "en": "Marginal cost as TC derivative" },
+        "parentId": "short-run-costs"
+      },
+      {
+        "id": "mc-crosses-atc",
+        "label": { "pl": "MC przecina ATC w minimum", "en": "MC crosses ATC at minimum" },
+        "parentId": "short-run-costs"
+      },
+      {
+        "id": "two-kinds-of-profit",
+        "label": { "pl": "Zysk księgowy i ekonomiczny", "en": "Accounting and economic profit" },
+        "parentId": "costs-and-profit"
+      },
+      {
+        "id": "opportunity-cost",
+        "label": { "pl": "Zysk ekonomiczny odejmuje koszt alternatywny", "en": "Economic profit subtracts opportunity cost" },
+        "parentId": "two-kinds-of-profit"
+      },
+      {
+        "id": "zero-economic-profit",
+        "label": { "pl": "Zerowy zysk ekonomiczny pokrywa koszt alternatywny", "en": "Zero economic profit covers opportunity cost" },
+        "parentId": "two-kinds-of-profit"
+      },
+      {
+        "id": "price-taker-decisions",
+        "label": { "pl": "Decyzje cenobiorcy", "en": "Price taker's decisions" },
+        "parentId": "costs-and-profit"
+      },
+      {
+        "id": "optimal-output",
+        "label": { "pl": "Optymalna produkcja przy P = MC", "en": "Optimal output where P = MC" },
+        "parentId": "price-taker-decisions"
+      },
+      {
+        "id": "shutdown-rule",
+        "label": { "pl": "Wstrzymanie produkcji poniżej minimum AVC", "en": "Shutdown below minimum AVC" },
+        "parentId": "price-taker-decisions"
+      },
+      {
+        "id": "break-even-price",
+        "label": { "pl": "Próg rentowności w minimum ATC", "en": "Break-even at minimum ATC" },
+        "parentId": "price-taker-decisions"
+      }
+    ]
+  }
+}

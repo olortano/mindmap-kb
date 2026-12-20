@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "maximum-profit",
+  "topicId": "costs-and-profit",
+  "title": { "pl": "Maksymalny zysk cenobiorcy", "en": "Maximum profit of a price taker" },
+  "prompt": {
+    "pl": "Przedsiębiorstwo jest cenobiorcą i sprzedaje swój produkt po {{p}} PLN za kg. Jego dzienny koszt całkowity w PLN wynosi TC(q) = {{f}} + {{c}} · q + {{d}} · q², gdzie q to produkcja w kg, a TC obejmuje koszty alternatywne. Przedsiębiorstwo może wybrać dowolną nieujemną wielkość produkcji, także ułamkową, i sprzedaje wszystko, co wytworzy. Oblicz największy możliwy dzienny zysk ekonomiczny w PLN. Podaj wynik z dokładnością do 2 miejsc po przecinku.",
+    "en": "A firm is a price taker and sells its product at {{p}} PLN per kg. Its daily total cost in PLN is TC(q) = {{f}} + {{c}} · q + {{d}} · q², where q is output in kg and TC includes opportunity costs. The firm can choose any non-negative output, including fractions, and sells everything it makes. Calculate the largest possible daily economic profit in PLN. Give the result to 2 decimal places."
+  },
+  "parameters": [
+    { "name": "p", "type": "int", "min": 50, "max": 90, "step": 2, "unit": "PLN/kg" },
+    { "name": "f", "type": "int", "min": 20, "max": 60, "step": 5, "unit": "PLN" },
+    { "name": "c", "type": "int", "min": 10, "max": 20, "step": 2, "unit": "PLN/kg" },
+    { "name": "d", "type": "int", "min": 1, "max": 3, "step": 1, "unit": "PLN/kg²" }
+  ],
+  "answer": {
+    "formula": "(p - c)^2 / (4 * d) - f",
+    "unit": "PLN",
+    "tolerance": { "type": "relative", "value": 0.01 }
+  },
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Exercise and parameter ranges written from scratch for this knowledge base; the method is standard introductory microeconomics."
+  }
+}

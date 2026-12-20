@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "consumer-choice",
+  "title": { "pl": "Wybór konsumenta", "en": "Consumer choice" },
+  "summary": {
+    "pl": "Konsument wybiera najwyżej ceniony koszyk spośród tych, na które go stać, a w typowym optimum krańcowa stopa substytucji równa się stosunkowi cen.",
+    "en": "A consumer picks the most preferred bundle among the affordable ones, and at a typical optimum the marginal rate of substitution equals the price ratio."
+  },
+  "body": {
+    "pl": "Konsument wybiera ilości dwóch dóbr, x i y, tak aby otrzymać najwyżej ceniony koszyk, na jaki go stać. Zakładamy, że potrafi spójnie uszeregować wszystkie koszyki i woli mieć więcej niż mniej. Krzywa obojętności łączy koszyki jednakowo cenione. Linia budżetu px·x + py·y = M łączy koszyki, które pochłaniają cały dochód M.\n\nKrańcowa stopa substytucji (MRS) mówi, z ilu jednostek y konsument jest gotów zrezygnować za dodatkową jednostkę x przy tej samej użyteczności. Jest równa ilorazowi użyteczności krańcowych MUx/MUy. Rynek pozwala wymieniać dobra w stosunku px/py. Jeśli krzywe obojętności są gładkie i wypukłe, a konsument kupuje oba dobra, to w optimum MRS = px/py.\n\nNiech U = x·y², px = 4 PLN, py = 2 PLN i M = 60 PLN. Wtedy MUx = y² i MUy = 2xy, więc MRS = y/(2x). Warunek y/(2x) = 4/2 daje y = 4x. Z równania budżetu 4x + 2·4x = 60 otrzymujemy 12x = 60, stąd x = 5 i y = 20. Wydatki wynoszą 20 + 40 = 60 PLN, a użyteczność 5·20² = 2000. Koszyk x = 10 i y = 10 też kosztuje 60 PLN, lecz daje użyteczność tylko 10·10² = 1000.\n\nCzęstym błędem jest zrównywanie samych użyteczności krańcowych. W optimum równe są użyteczności krańcowe przypadające na 1 PLN, tutaj 400/4 = 200/2 = 100. Warunek styczności zawodzi dla doskonałych substytutów, których MRS jest stała. Jeśli różni się ona od px/py, konsument kupuje tylko jedno z dóbr. Liczba 2000 nie mierzy zadowolenia, ponieważ użyteczność służy tu jedynie do porządkowania koszyków.",
+    "en": "A consumer chooses quantities of two goods, x and y, to obtain the most preferred affordable bundle. We assume the consumer can rank all bundles consistently and prefers more to less. An indifference curve joins bundles that are valued equally. The budget line px·x + py·y = M joins bundles that use up the whole income M.\n\nThe marginal rate of substitution (MRS) tells us how many units of y the consumer would give up for one more unit of x at the same utility. It equals the ratio of marginal utilities MUx/MUy. The market exchanges the goods at the rate px/py. If indifference curves are smooth and convex and the consumer buys both goods, then MRS = px/py at the optimum.\n\nLet U = x·y², px = 4 PLN, py = 2 PLN and M = 60 PLN. Then MUx = y² and MUy = 2xy, so MRS = y/(2x). The condition y/(2x) = 4/2 gives y = 4x. From the budget equation 4x + 2·4x = 60 we get 12x = 60, hence x = 5 and y = 20. Spending is 20 + 40 = 60 PLN and utility is 5·20² = 2000. The bundle x = 10 and y = 10 also costs 60 PLN but gives utility of only 10·10² = 1000.\n\nA common mistake is to equate the marginal utilities themselves. At the optimum, marginal utilities per 1 PLN are equal, here 400/4 = 200/2 = 100. The tangency condition fails for perfect substitutes, whose MRS is constant. If it differs from px/py, the consumer buys only one good. The number 2000 does not measure satisfaction, because utility here only ranks bundles."
+  },
+  "glossaryIds": ["budget-line", "indifference-curve", "marginal-rate-of-substitution"],
+  "sourceRef": {
+    "type": "own-words",
+    "note": "Explanation and numeric example written from scratch for this knowledge base; the content is standard introductory microeconomics."
+  }
+}
