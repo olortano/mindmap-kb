@@ -6,6 +6,8 @@ Content is plain JSON in Polish and English. Every pull request must pass four
 automated gates, so nothing here contains personal data, binaries, unattributed
 text or formulas that break.
 
+[CONTRIBUTING.md](CONTRIBUTING.md) explains how to add or correct content.
+
 ## Layout
 
 | Path | Content |
